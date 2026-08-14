@@ -1,0 +1,62 @@
+PRAVEEN
+
+Software Developer | Web Developer | AI Enthusiast
+
+Profile:
+I am a pre-final year B.Tech Computer Science & Business Systems student at Excel Engineering College, focused on building efficient, scalable, and user-friendly software solutions.
+
+Education:
+B.Tech — Computer Science & Business Systems (CSBS)
+Excel Engineering College
+2023 – 2027
+CGPA: 8.2 / 10.0
+
+Class XII
+Govt. Higher Secondary School, Saravanapuram, Tirupur
+2020 – 2021
+Aggregate: 72.16%
+
+Class X
+Govt. Higher Secondary School, Saravanapuram, Tirupur
+2018 – 2019
+Aggregate: 100%
+
+Skills:
+Languages: HTML, CSS, Java, Python
+Frameworks: Django, Express.js, Node.js
+Databases: MySQL, MongoDB
+Tools & Cloud: Git, GitHub, VS Code, XAMPP, Antigravity
+
+Experience:
+Web Developer — Cyber Security and Digital Forensics
+December 2026
+- Assisted in identifying security vulnerabilities through vulnerability assessment and basic penetration testing on web applications and networks.
+- Implemented security best practices, monitored system activities, and supported incident analysis to improve cybersecurity and data protection.
+
+Projects:
+1. Passport Verification System
+Duration: Feb 2026 – Apr 2026
+Developed an Online Passport Verification System to streamline passport application processing through secure user authentication and digital document verification.
+Features:
+- Role-based access
+- Application status tracking
+- Responsive user interface
+- Digital document verification
+Tech Stack: Python, Django, Java, HTML, CSS, JavaScript, MySQL
+
+2. Thiran 360AI - Credit Referral System
+Type: Industry Project
+Duration: Mar 2026 – Apr 2026
+Built a Credit Referral System for managing customer referrals, tracking referral status, credit approvals, and secure user authentication through a centralized web platform.
+Tech Stack: Python, Django, HTML, CSS, JavaScript, Bootstrap, MySQL
+
+Certifications & Achievements:
+- Networking Fundamentals for Cybersecurity — L&T
+- DRDO Sponsored National Level Seminar on "The Future is Small: MEMS" — participation certificate
+- MIN-ENTHRA 2K24 National Level Technical Symposium — Paper Presentation — participation certificate
+
+Contact:
+Email: praveenvelusamy49@gmail.com
+Phone: +91 9363337660
+LinkedIn: linkedin.com/in/Praveen-velusamy
+GitHub: github.com/Praveen-velusamy
